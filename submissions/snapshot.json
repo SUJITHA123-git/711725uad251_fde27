@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-30T09:30:16Z",
+  "generated_at": "2026-12-30T09:31:01Z",
   "installation_id": "8f90005c-8427-4809-a874-a914a4bd5367",
   "integrity_flags": [],
-  "log_head_hash": "09769761a99055013cfdb18c8a01b7d46410c6cd7e4f62b68fe3de5213d791db",
-  "log_head_seq": 30,
-  "previous_commit": "be18f1c0e70e0ab48ba0dcee7b0251fed52c9a87",
-  "previous_snapshot_hash": "e270e215d913b9698c3d63152a690fa081b1c808b5a1f919e2419f34bf0c78d3",
+  "log_head_hash": "88924679d922afd95bc7764a45f606b34eea5eb374574a4945b2001416a7399f",
+  "log_head_seq": 31,
+  "previous_commit": "1b0d3ff5da8a61db3c83d66f8d4f4c5bd20df64d",
+  "previous_snapshot_hash": "8e12c83906804f06cc695b0d85144a01ca5d575f1f2e774156cd73d9b562d208",
   "sealed_count": 1,
   "sealed_head_sha256": "24fcf6c818a6932fe6b40dbae94352b75990527a06274ad9df7f07a17b542953",
-  "snapshot_id": "765941f0-879f-45e9-a59c-b4e0e7f94eb8",
+  "snapshot_id": "7d448ee3-4595-4656-b140-34f13f0ab0c5",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -181,9 +181,12 @@
         "activities": [
           {
             "activity_id": "d2-branches",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "d2-clean-answer",
@@ -285,7 +288,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d02-decisions"
@@ -2987,7 +2990,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 70
+    "xp_total": 76
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
