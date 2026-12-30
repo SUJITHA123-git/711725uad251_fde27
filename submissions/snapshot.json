@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-30T10:17:26Z",
+  "generated_at": "2026-12-30T10:33:54Z",
   "installation_id": "8f90005c-8427-4809-a874-a914a4bd5367",
   "integrity_flags": [],
-  "log_head_hash": "22a517647e6d4ed88a8f2a560054488de5caab3ef8f49270f471bac710ca16f1",
-  "log_head_seq": 39,
-  "previous_commit": "8b2a3e8dee8c63507206a88a946967e93e6f92dd",
-  "previous_snapshot_hash": "981df75928a8d389d4b779068b3f8faeafed36dc01b04087791097ec7c29f2fc",
+  "log_head_hash": "0b7ac9555803520cdb43b94f6caf3b804b0a246d9c3555cf816dc1934033c6eb",
+  "log_head_seq": 40,
+  "previous_commit": "9982da04166be1c2012670c36c3406603751e514",
+  "previous_snapshot_hash": "1804427c7e54bf5dee580a48de03215bef16704590641e3978ba5e28b8979467",
   "sealed_count": 1,
   "sealed_head_sha256": "24fcf6c818a6932fe6b40dbae94352b75990527a06274ad9df7f07a17b542953",
-  "snapshot_id": "7ebefaa3-4c91-4b08-b276-e25502c62fff",
+  "snapshot_id": "d5e81097-d877-406c-b1b3-36965b46dcb1",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -277,9 +277,12 @@
           },
           {
             "activity_id": "d2-repair-cost",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d2-room-check",
@@ -309,7 +312,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d02-decisions"
@@ -3011,7 +3014,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 112
+    "xp_total": 116
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3024,6 +3027,7 @@
     "work/d02-decisions/d2-fix-limit.py.age",
     "work/d02-decisions/d2-fix-or.py.age",
     "work/d02-decisions/d2-gate-program.py.age",
+    "work/d02-decisions/d2-repair-cost.py.age",
     "work/d02-decisions/d2-room-check.py.age"
   ]
 }
