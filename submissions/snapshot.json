@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-31T09:03:39Z",
+  "generated_at": "2026-12-31T09:04:18Z",
   "installation_id": "8f90005c-8427-4809-a874-a914a4bd5367",
   "integrity_flags": [],
-  "log_head_hash": "b2b1d9adcf22cc43fd3c29cbc8317e83460a08bb5f9f9cb57489ef779f3e0321",
-  "log_head_seq": 70,
-  "previous_commit": "7a08bf8e81abd9dbf6e139da66579689565cfef2",
-  "previous_snapshot_hash": "3cae2f96ef4a7bd5ae1a97671988c550936e259331fd9653897c34a8dcc12e1d",
+  "log_head_hash": "fa8e7cd0102afbbc6d30fbc2661dac0de5d7f8efbb03680a7b1cedf4ac37f94f",
+  "log_head_seq": 72,
+  "previous_commit": "5f26fb0b166c8711dc98af13bb272ee23bb34c30",
+  "previous_snapshot_hash": "48e45a1baf54e57b9c7910aa5cb3d7f762af3c8f46b2d05ca421f052aafe0ba4",
   "sealed_count": 3,
   "sealed_head_sha256": "dbe8a44c3e3d058130ab917fcfd3aa1cfeb295012765a07e1187dd266825b7e5",
-  "snapshot_id": "0fc8e442-c64d-4390-8249-29d8e2bbd7c5",
+  "snapshot_id": "10ddf2d6-fd18-4928-8ba3-ae0558c3e073",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -35,6 +35,10 @@
       {
         "earned_at": "2026-12-31T09:03:34Z",
         "id": "three_learning_days"
+      },
+      {
+        "earned_at": "2026-12-31T09:03:42Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -406,9 +410,12 @@
           },
           {
             "activity_id": "d3-range-end",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "d3-step-shift",
@@ -424,7 +431,7 @@
           },
           {
             "activity_id": "d3-why-loop",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -432,7 +439,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d03-loops"
@@ -3024,7 +3031,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 125
+    "xp_total": 131
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
