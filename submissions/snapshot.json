@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2027-01-01T15:49:09Z",
+  "generated_at": "2027-01-01T15:54:27Z",
   "installation_id": "8f90005c-8427-4809-a874-a914a4bd5367",
   "integrity_flags": [],
-  "log_head_hash": "86731b371e265388215f7e3428160157d7e59e35574daaec94c893f2e685ad3f",
-  "log_head_seq": 114,
-  "previous_commit": "1afff6d4e4078d36683e573488e4188a81714764",
-  "previous_snapshot_hash": "1910c23ba002569cdd0d9306fee68e9aa7d6d61e281cbd9ccf5c95a92c291147",
+  "log_head_hash": "e7b236acb814990295795bf3947c4199e259b96ee377fe7248cf4755cbab4cfa",
+  "log_head_seq": 115,
+  "previous_commit": "8cfeec942ec88bd50e4cadd58b3d75232a21a275",
+  "previous_snapshot_hash": "97949568d59bd542c10b81aa3b4fb3b59e934fd4f40dc2f3a9bfd4286e09349e",
   "sealed_count": 6,
   "sealed_head_sha256": "c0b4346fcb783f08b77e86b613db3ee2d7c6e10a909948d02195a2efeadfb102",
-  "snapshot_id": "3ba53400-4802-4dfa-b986-cba67a080c1f",
+  "snapshot_id": "2dc4ab50-391b-4eae-b062-ec99b9fa5b08",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -514,9 +514,12 @@
           },
           {
             "activity_id": "d4-fix-none",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "d4-priority-function",
@@ -588,7 +591,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 4,
+        "activities_passed": 5,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d04-functions"
@@ -3070,7 +3073,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 210
+    "xp_total": 216
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
@@ -3091,6 +3094,7 @@
     "work/d03-loops/d3-fix-reset.py.age",
     "work/d03-loops/d3-print-rooms.py.age",
     "work/d03-loops/d3-water-report.py.age",
-    "work/d04-functions/d4-first-function.py.age"
+    "work/d04-functions/d4-first-function.py.age",
+    "work/d04-functions/d4-fix-none.py.age"
   ]
 }
