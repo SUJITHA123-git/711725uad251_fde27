@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-31T09:29:55Z",
+  "generated_at": "2027-01-01T13:28:51Z",
   "installation_id": "8f90005c-8427-4809-a874-a914a4bd5367",
   "integrity_flags": [],
-  "log_head_hash": "19391712ac729137f88daa03ad60485886498bf5ff7e7f0ab1a8869bb91d1930",
-  "log_head_seq": 78,
-  "previous_commit": "317bbe68bd90b9d598d19a429c74e870debb574b",
-  "previous_snapshot_hash": "85d1b8277d3fae982e4411877bb090d56dceaec276576099bc725a8d1d6aa70b",
+  "log_head_hash": "1ccb123c44043ad271362b7baf49c5f63e6bf2ac6427569b810d73ea4d794817",
+  "log_head_seq": 79,
+  "previous_commit": "2e5b43b941a0aad391b1f6ad6f544090ab0b0083",
+  "previous_snapshot_hash": "6f5ff4de9ceae9e5b298e983142332fb673d14b39ab2455c7339113f7318744c",
   "sealed_count": 3,
   "sealed_head_sha256": "dbe8a44c3e3d058130ab917fcfd3aa1cfeb295012765a07e1187dd266825b7e5",
-  "snapshot_id": "266ea6f2-adf5-4802-a931-ed7de5c281ec",
+  "snapshot_id": "d74f02c4-fba1-40e1-b9f8-8fb1372b8056",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -431,9 +431,12 @@
           },
           {
             "activity_id": "d3-step-shift",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "d3-water-report",
@@ -451,7 +454,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 7,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d03-loops"
@@ -3043,7 +3046,7 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 155
+    "xp_total": 161
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
